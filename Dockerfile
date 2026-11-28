@@ -10,4 +10,4 @@ EXPOSE 8080
 
 USER node
 
-CMD ["http-server", ".", "-a", "0.0.0.0", "-p", "8080"]z
+CMD ["http-server", ".", "-a", "0.0.0.0", "-p", "8080"]
