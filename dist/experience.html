@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An engineering portfolio featuring work experience, technical skills, and project case studies.">
+  <title>Christopher Johnston | Work Experience</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./navigation.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="layout">
+  <aside class="sidebar" aria-label="Profile and navigation">
+    <figure class="portrait">
+      <img src="./assets/portrait.jpg" width="640" height="720" alt="Sample profile photograph">
+    </figure>
+    <div class="identity"><strong>Christopher Jonhston</strong><span>Intelligent Systems Engineer</span></div>
+    <nav aria-label="Portfolio">
+      <a href="index.html" aria-current="page"><span aria-hidden="true">⌂</span> Overview</a>
+      <a href="#experience"><span aria-hidden="true">▣</span> Work Experience</a>
+      <a href="skills.html"><span aria-hidden="true">◇</span> Skills</a>
+      <a href="projects.html"><span aria-hidden="true">▤</span> Projects</a>
+      <a href="education.html"><span aria-hidden="true">◎</span> Education</a>
+      <a href="contact.html"><span aria-hidden="true">✉</span> Contact</a>
+    </nav>
+  </aside>
+  <main id="content" tabindex="-1">
+    <header class="masthead">
+      <div><span class="mark" aria-hidden="true">+</span> Engineering portfolio</div>
+      <span class="draft"></span>
+    </header>
+    <section class="panel inner" id="experience" aria-labelledby="experience-title">
+      <h1 id="experience-title">Work Experience</h1>
+      <p class="intro">My professional experience spans software engineering, cloud infrastructure, cybersecurity, and technical business management. The following roles highlight the engineering problems I addressed, the decisions I made, and the results of my work.</p>
+      <article class="entry">
+        <p class="eyebrow">July 2024 – December 2026</p>
+        <h2>Chief Security Office | Technology Development Program</h2>
+        <p class="meta">AT&T Corp. · Atlanta, GA</p>
+        <p>Worked across cloud infrastructure, cybersecurity, business systems, and architecture teams, combining hands-on engineering with technical business management to improve system reliability, operational efficiency, and engineering delivery.</p>
+        <ul>
+          <li>Maintained and upgraded 22 Azure Kubernetes Service (AKS) clusters and deployed Rainmaker, an internal Apache JMeter-based load-testing platform. Supported engineering teams in validating application scalability and determining infrastructure requirements, enabling better resource allocation and lower maintenance costs.</li>
+          <li>Contributed to the automation of Terraform infrastructure deployments through GitHub Actions to address the risk of unintended Azure virtual machine replacements during configuration updates. Improved deployment reliability by helping preserve existing virtual machines and IP addresses while maintaining version-controlled infrastructure configurations.</li>
+          <li>Managed six Azure virtual machines supporting load-testing activities across 12 teams, coordinating infrastructure needs and helping teams access the resources required to validate application performance.</li>
+          <li>Managed enterprise-wide security approvals and allowlisting for cloud-based load-testing software, enabling teams to use more cost-effective testing infrastructure while maintaining security controls against unauthorized traffic and potential denial-of-service disruptions. This helped reduce Azure compute and storage costs.</li>
+          <li>Identified an inefficient Salesforce-related data retrieval and reporting process that required approximately two hours of manual effort. Optimized the query and automated the workflow, reducing execution time to approximately five seconds and freeing staff to focus on higher-value work.</li>
+          <li>Automated Agile feature documentation using Python and the Azure DevOps API, replacing repetitive manual data collection and document preparation. Reduced processing time by 99.93% and supported biweekly presentations to more than 20 stakeholders.</li>
+          <li>Developed a quantitative value model covering more than 60 Agile epics, estimating revenue generation and cost savings to translate engineering work into measurable business impact. The analysis was used in leadership discussions and helped secure increased funding for future initiatives.</li>
+          <li>Organized and prioritized 1,084 customer notifications using a custom risk-based framework centered on customer safety and potential financial loss. Reduced processing time by 20%, met strict delivery deadlines, and enabled the team to accommodate a growing customer base without additional resources.</li>
+          <li>Restructured the architecture team’s work-in-progress tracking by making pending assignments, active work, and projected completion dates visible to engineers and management. Improved workload visibility and enabled more informed decisions about capacity, incoming requests, and delivery commitments.</li>
+          <li>Developed a WordPress-based HTML5 landing page to centralize visibility into team work in progress, reducing the need for recurring coordination meetings by approximately three hours per week.</li>
+          <li>Improved an Excel-based roster used to manage information for 108 team members, streamlining the maintenance and accessibility of workforce information.
+          <li>Coordinated documentation and reporting across five Scrum teams and more than 100 files, consolidating engineering progress into biweekly updates that gave stakeholders greater visibility into delivery and business outcomes.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <p class="eyebrow">April 2024 – December 2024</p>
+        <h2>Full-Stack Developer</h2>
+        <p class="meta">Indiana University · Bloomington, IN</p>
+        <p>Worked on a three-person engineering team developing server infrastructure for the U.S. Department of Transportation’s Freight Analysis Framework (FAF), with responsibility for backend architecture and translating customer requirements into technical solutions.</p>
+        <lu>
+          <li>Designed and implemented a server and RESTful API that enabled external developers to query public Freight Analysis Framework transportation datasets programmatically. Replaced the need for consumers to implement their own data-access infrastructure with a reusable interface for accessing freight information.</li>
+          <li>Evaluated Django and Flask against the project’s database and backend requirements, selecting Django for its built-in capabilities and fit with the MySQL-backed architecture. Established the technical direction for the team and implemented a maintainable foundation for serving large transportation datasets.</li>
+          <li>Designed the backend data-access architecture in Python and MySQL and optimized database queries to improve response times for external requests. Structured the API around the needs of downstream consumers while keeping data retrieval logic centralized.</li>
+          <li>Collaborated with faculty and Department of Transportation representatives to translate customer requirements into backend functionality, address data security and government compliance requirements, and demonstrate progress through stakeholder presentations and sprint planning.</li>
+          <li>Created API usage documentation to help external developers understand available functionality and integrate transportation data into their own applications, improving the accessibility and usability of the system.</li>
+        </lu>
+      </article>
+      </article>
+      <article class="entry">
+        <p class="eyebrow">June 2023 – August 2023</p>
+        <h2>Technical Business Manager Intern | Chief Security Office</h2>
+        <p class="meta">AT&T · Atlanta, GA</p>
+        <p>Supported enterprise network security initiatives and led Agile coordination for an intern product development team.</p>
+        <lu>
+          <li>Developed and executed test cases for Palo Alto Networks GlobalProtect VPN to evaluate functionality, security, and user experience before migration. Helped validate the remote-access solution and identify issues through structured testing.</li>
+          <li>Coordinated the migration of 40 Atlanta-based interns from Cisco VPN to GlobalProtect, supporting the transition to the enterprise remote-access platform and maintaining access to required work resources.</li>
+          <li>Served as Scrum Master for a five-person team developing a patent-track product concept. Facilitated sprint planning and Agile ceremonies, coordinated team priorities, and helped organize the development effort toward a common product objective.</li>
+        </lu>
+      </article>
+    </section>
+    <footer><span>Christopher Johnston</span></footer>
+  </main>
+</div>
+</body>
+</html>
